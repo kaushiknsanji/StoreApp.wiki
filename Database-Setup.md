@@ -1,4 +1,3 @@
-# Database Setup
 
 <img src="https://user-images.githubusercontent.com/26028981/49726940-23750b80-fc95-11e8-81c4-86b6df11d870.png"/>
 
