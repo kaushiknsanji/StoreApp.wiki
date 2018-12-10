@@ -1,0 +1,1 @@
+* [Schema](https://github.com/kaushiknsanji/StoreApp/wiki/Database-Setup#schema)
